@@ -2,3 +2,6 @@
 /dist/
 /lib/
 /file/
+
+# macOS Finder metadata — never part of the source
+.DS_Store
